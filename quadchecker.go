@@ -176,11 +176,11 @@ func main() {
 
 	// Define the quads with their corresponding patterns
 	quads := []Quad{
-		{"quadA", 0, 0, quadaPattern}, // Include Quada with its pattern function
-		{"quadB", 0, 0, quadbPattern}, // Include Quadb with its pattern function
-		{"quadC", 0, 0, quadcPattern}, // Include Quadc with its pattern function
-		{"quadD", 0, 0, quaddPattern}, // Include Quadd with its pattern function
-		{"quadE", 0, 0, quadEPattern}, // Include quadE with its pattern function
+		{"quadA", 0, 0, quadaPattern}
+		{"quadB", 0, 0, quadbPattern}
+		{"quadC", 0, 0, quadcPattern}
+		{"quadD", 0, 0, quaddPattern}
+		{"quadE", 0, 0, quadEPattern}
 	}
 
 	// Get dimensions from command line arguments
